@@ -2,6 +2,8 @@
 
 Modern 24×24 Pure Monotone Solid musical instrument, gear & notation icon library (164 icons) built for npm, React, Vue, Svelte, Figma, and raw SVG.
 
+**[Browse all the BandBliss icons at icons.bandbliss.com](https://icons.bandbliss.com)**
+
 ## Install
 
 ```bash
@@ -53,6 +55,28 @@ import { ElectricGuitarIcon as SvelteIcon } from "bandbliss-icons/svelte";
 - **SVG sprite**: Each `<symbol>` is self-contained and inherits `currentColor` from its host
 - **Metadata manifest**: Ships `icons.json` for search, Iconify indexing, and design-system tooling
 
+## Icons
+
+### Band & Studio (16)
+
+Electric Guitar, Acoustic Guitar, Bass Guitar, Drum Kit, Snare Drum, Hi-Hat Cymbals, Synthesizer, MIDI Controller, Hollow-Body Guitar, Vibraphone, Electric Organ, Upright Piano, Flugelhorn, Crash / Ride Cymbal, Cajon, Cowbell
+
+### Classical & Orchestral (26)
+
+Grand Piano, Violin, Cello, Double Bass, Concert Harp, Trumpet, French Horn, Trombone, Tuba, Concert Flute, Clarinet, Bass Clarinet, Alto Saxophone, Tenor Saxophone, Baritone Saxophone, Oboe, Bassoon, Timpani, Viola, Euphonium, Tubular Bells, Marimba, Orchestral Cymbals, Triangle, Concert Bass Drum, Orchestral Gong
+
+### Folk & World (16)
+
+Ukulele, Banjo, Mandolin, Accordion, Harmonica, Bagpipes, Pan Flute, Djembe, Conga Drum, Bongos, Tambourine, Maracas, Sitar, Erhu, Kalimba, Xylophone
+
+### Gear & Objects (14)
+
+Stage Microphone, Condenser Mic, Turntable, DJ Mixer, Guitar Amplifier, Effects Pedal, Metronome, Monitor Headphones, Guitar Pick, Capo, Conductor Stand, Conductor's Baton, Tuning Fork, Sheet Music
+
+### Music Notation (92)
+
+Treble Clef, Bass Clef, Alto Clef, Quarter Note, Eighth Note, Beamed Eighth Notes, Whole Rest, Half Rest, Quarter Rest, Eighth Rest, Sixteenth Rest, Thirty Second Rest, Sharp, Flat, Natural, Fermata, End Repeat, Common Time, Cut Time, 2/2 Time, 3/2 Time, 2/4 Time, 3/4 Time, 4/4 Time, 5/4 Time, 3/8 Time, 5/8 Time, 6/8 Time, 7/8 Time, 9/8 Time, 12/8 Time, Whole Note, Half Note, Sixteenth Note, Thirty Second Note, Dotted Quarter Note, Multimeasure Rest, Double Sharp, Double Flat, Music Staff, Double Barline, Final Barline, Start Repeat, Coda, Segno, Staccato, Tenuto, Accent, Marcato, Breath Mark, Caesura, Crescendo, Diminuendo, Trill, Up Bow, Down Bow, Neutral Clef, Breve Note, Sixty Fourth Note, Breve Rest, Sixty Fourth Rest, Single Barline, Measure Repeat, First Ending, Second Ending, Staccatissimo, Tenuto Staccato, Slur, Tie, Triplet, Upper Mordent, Lower Mordent, Turn, Arpeggio, Tremolo, Harmonic Circle, Pedal Release, Sustain Pedal Bracket, Glissando, Ledger Line, Ottava Up, Ottava Down, Piano Dynamic, Pianissimo, Pianississimo, Mezzo Piano, Mezzo Forte, Forte, Fortissimo, Fortississimo, Sforzando, Forte Piano
+
 ## License
 
-MIT
+MIT © Victris AI. BandBliss is made by Victris AI.

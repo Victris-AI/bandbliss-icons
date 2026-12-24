@@ -26,9 +26,9 @@ jobs:
           npm --version
           node -e "const v=require('child_process').execSync('npm --version').toString().trim().split('.').map(Number); if (v[0] < 11 || (v[0] === 11 && (v[1] < 5 || (v[1] === 5 && v[2] < 1)))) { console.error('npm ' + v.join('.') + ' is older than 11.5.1'); process.exit(1); }"
 
-      # First publish uses an npm token stored as the repository secret NPM_TOKEN.
-      # Once bandbliss-icons exists on npm, trusted publishing can replace the token.
+      # Publishes through npm trusted publishing (OIDC), so no npm token is needed.
+      # The trusted publisher on npm must be configured for this repo and publish.yml first,
+      # which requires the package to already exist on npm (placeholder version published by hand).
+      # Trusted publishing from GitHub Actions adds provenance automatically.
       - name: Publish with provenance
         run: npm publish --provenance --access public
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

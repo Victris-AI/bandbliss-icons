@@ -43,7 +43,7 @@ import { ElectricGuitarIcon as SvelteIcon } from "bandbliss-icons/svelte";
 
 ```html
 <svg width="24" height="24" aria-hidden="true" focusable="false">
-  <use href="https://cdn.jsdelivr.net/npm/bandbliss-icons@1.0.0/icons/sprite.svg#bb-electric-guitar" />
+  <use href="https://cdn.jsdelivr.net/npm/bandbliss-icons@1.0.1/icons/sprite.svg#bb-electric-guitar" />
 </svg>
 ```
 
@@ -79,4 +79,4 @@ Treble Clef, Bass Clef, Alto Clef, Quarter Note, Eighth Note, Beamed Eighth Note
 
 ## License
 
-MIT © Victris AI. BandBliss is made by Victris AI.
+MIT © Victris AI LLC. BandBliss is made by Victris AI LLC.

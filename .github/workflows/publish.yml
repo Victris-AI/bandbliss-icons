@@ -1,0 +1,34 @@
+name: Publish bandbliss-icons to npm
+
+# Manual trigger only. Nothing publishes until this workflow is run by hand.
+on:
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+
+      # Trusted publishing / provenance support needs npm >= 11.5.1
+      - name: Ensure npm >= 11.5.1
+        run: |
+          npm install -g npm@latest
+          node --version
+          npm --version
+          node -e "const v=require('child_process').execSync('npm --version').toString().trim().split('.').map(Number); if (v[0] < 11 || (v[0] === 11 && (v[1] < 5 || (v[1] === 5 && v[2] < 1)))) { console.error('npm ' + v.join('.') + ' is older than 11.5.1'); process.exit(1); }"
+
+      # First publish uses an npm token stored as the repository secret NPM_TOKEN.
+      # Once bandbliss-icons exists on npm, trusted publishing can replace the token.
+      - name: Publish with provenance
+        run: npm publish --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

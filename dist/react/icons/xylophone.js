@@ -1,0 +1,9 @@
+import { createBandBlissIcon } from "../createBandBlissIcon.js";
+
+const XylophoneIcon = /*#__PURE__*/ createBandBlissIcon(
+  "XylophoneIcon",
+  "xylophone",
+  [["path",{"d":"M3.5 14.5h17","fill":"none","stroke":"currentColor","strokeWidth":2.1,"strokeLinecap":"round","strokeLinejoin":"round"}],["path",{"d":"M3.55 8.25h1.4a1.05 1.05 0 0 1 1.05 1.05v10.4a1.05 1.05 0 0 1 -1.05 1.05h-1.4a1.05 1.05 0 0 1 -1.05 -1.05v-10.4a1.05 1.05 0 0 1 1.05 -1.05Z"}],["path",{"d":"M8.8 9.45h1.4a1.05 1.05 0 0 1 1.05 1.05v8a1.05 1.05 0 0 1 -1.05 1.05h-1.4a1.05 1.05 0 0 1 -1.05 -1.05v-8a1.05 1.05 0 0 1 1.05 -1.05Z"}],["path",{"d":"M14.05 10.65h1.4a1.05 1.05 0 0 1 1.05 1.05v5.6a1.05 1.05 0 0 1 -1.05 1.05h-1.4a1.05 1.05 0 0 1 -1.05 -1.05v-5.6a1.05 1.05 0 0 1 1.05 -1.05Z"}],["path",{"d":"M19.3 11.85h1.4a1.05 1.05 0 0 1 1.05 1.05v3.2a1.05 1.05 0 0 1 -1.05 1.05h-1.4a1.05 1.05 0 0 1 -1.05 -1.05v-3.2a1.05 1.05 0 0 1 1.05 -1.05Z"}],["path",{"d":"M10.1 4.75 20.3 8.5","fill":"none","stroke":"currentColor","strokeWidth":1.9,"strokeLinecap":"round","strokeLinejoin":"round"}],["path",{"d":"M8 4.75a2.1 2.1 0 1 0 4.2 0a2.1 2.1 0 1 0 -4.2 0Z"}]]
+);
+
+export default XylophoneIcon;

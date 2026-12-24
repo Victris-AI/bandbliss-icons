@@ -1,0 +1,9 @@
+import { createBandBlissIcon } from "../createBandBlissIcon.js";
+
+const BanjoIcon = /*#__PURE__*/ createBandBlissIcon(
+  "BanjoIcon",
+  "banjo",
+  [["path",{"d":"M15.09 12.76a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M16.85 17a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M15.09 21.24a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M10.85 23a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M6.61 21.24a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M4.85 17a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M6.61 12.76a1.15 1.15 0 1 0 2.3 0a1.15 1.15 0 1 0 -2.3 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"fillRule":"evenodd","d":"M6.1 17a5.9 5.9 0 1 0 11.8 0a5.9 5.9 0 1 0 -11.8 0ZM8 17a4 4 0 1 0 8 0a4 4 0 1 0 -8 0Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M10.2 18.5h3.6","fill":"none","stroke":"currentColor","strokeWidth":1.8,"strokeLinecap":"round","strokeLinejoin":"round","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M10.7 12V4.4l-.8-3.2q-.2-1 .8-1h2.6q1 0 .8 1l-.8 3.2V12Z","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}],["path",{"d":"M9.1 1.7h5.8M9 7.7h2","fill":"none","stroke":"currentColor","strokeWidth":1.6,"strokeLinecap":"round","strokeLinejoin":"round","transform":"translate(1.1 .65) scale(.945) rotate(45 12 12)"}]]
+);
+
+export default BanjoIcon;

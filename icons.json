@@ -1,0 +1,2830 @@
+{
+  "name": "bandbliss-icons",
+  "version": "1.0.0",
+  "style": "monotone-solid",
+  "viewBox": "0 0 24 24",
+  "total": 164,
+  "families": [
+    "band-studio",
+    "gear-objects",
+    "classical",
+    "folk-world",
+    "music-notation"
+  ],
+  "icons": [
+    {
+      "id": "electric-guitar",
+      "name": "Electric Guitar",
+      "componentName": "ElectricGuitarIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "guitar",
+        "rock",
+        "band",
+        "electric",
+        "strat",
+        "riff",
+        "pop"
+      ]
+    },
+    {
+      "id": "acoustic-guitar",
+      "name": "Acoustic Guitar",
+      "componentName": "AcousticGuitarIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "guitar",
+        "acoustic",
+        "folk",
+        "unplugged",
+        "soundhole",
+        "chords"
+      ]
+    },
+    {
+      "id": "bass-guitar",
+      "name": "Bass Guitar",
+      "componentName": "BassGuitarIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "bass",
+        "rhythm",
+        "band",
+        "groove",
+        "four-string",
+        "low-end"
+      ]
+    },
+    {
+      "id": "drum-kit",
+      "name": "Drum Kit",
+      "componentName": "DrumKitIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "horizontal",
+      "tags": [
+        "drums",
+        "kit",
+        "kick",
+        "cymbals",
+        "rhythm",
+        "rock",
+        "beat"
+      ]
+    },
+    {
+      "id": "snare-drum",
+      "name": "Snare Drum",
+      "componentName": "SnareDrumIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "snare",
+        "drum",
+        "marching",
+        "sticks",
+        "percussion",
+        "backbeat"
+      ]
+    },
+    {
+      "id": "hi-hat",
+      "name": "Hi-Hat Cymbals",
+      "componentName": "HiHatIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "vertical",
+      "tags": [
+        "cymbal",
+        "hi-hat",
+        "drums",
+        "percussion",
+        "stand",
+        "groove"
+      ]
+    },
+    {
+      "id": "synthesizer",
+      "name": "Synthesizer",
+      "componentName": "SynthesizerIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Keys & Synths",
+      "keyline": "horizontal",
+      "tags": [
+        "synth",
+        "analog",
+        "electronic",
+        "keys",
+        "knobs",
+        "modular",
+        "pop"
+      ]
+    },
+    {
+      "id": "midi-keyboard",
+      "name": "MIDI Controller",
+      "componentName": "MidiKeyboardIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Keys & Synths",
+      "keyline": "horizontal",
+      "tags": [
+        "midi",
+        "pads",
+        "beatmaker",
+        "daw",
+        "studio",
+        "producer",
+        "keys"
+      ]
+    },
+    {
+      "id": "studio-mic",
+      "name": "Stage Microphone",
+      "componentName": "StudioMicIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Studio & Stage",
+      "keyline": "diagonal",
+      "tags": [
+        "microphone",
+        "vocal",
+        "singer",
+        "live",
+        "stage",
+        "dynamic"
+      ]
+    },
+    {
+      "id": "condenser-mic",
+      "name": "Condenser Mic",
+      "componentName": "CondenserMicIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Studio & Stage",
+      "keyline": "vertical",
+      "tags": [
+        "podcast",
+        "recording",
+        "vocal",
+        "studio",
+        "shockmount",
+        "broadcast"
+      ]
+    },
+    {
+      "id": "turntable",
+      "name": "Turntable",
+      "componentName": "TurntableIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Studio & Stage",
+      "keyline": "square",
+      "tags": [
+        "vinyl",
+        "dj",
+        "record",
+        "deck",
+        "scratch",
+        "hip-hop",
+        "platter"
+      ]
+    },
+    {
+      "id": "dj-mixer",
+      "name": "DJ Mixer",
+      "componentName": "DjMixerIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Studio & Stage",
+      "keyline": "square",
+      "tags": [
+        "mixer",
+        "fader",
+        "console",
+        "eq",
+        "dj",
+        "audio",
+        "studio"
+      ]
+    },
+    {
+      "id": "guitar-amp",
+      "name": "Guitar Amplifier",
+      "componentName": "GuitarAmpIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Studio & Stage",
+      "keyline": "square",
+      "tags": [
+        "amp",
+        "cabinet",
+        "speaker",
+        "combo",
+        "rock",
+        "tube",
+        "stage"
+      ]
+    },
+    {
+      "id": "effects-pedal",
+      "name": "Effects Pedal",
+      "componentName": "EffectsPedalIcon",
+      "family": "gear-objects",
+      "tier": "Extended",
+      "subfamily": "Studio & Stage",
+      "keyline": "horizontal",
+      "tags": [
+        "stompbox",
+        "pedal",
+        "distortion",
+        "reverb",
+        "delay",
+        "guitar"
+      ]
+    },
+    {
+      "id": "metronome",
+      "name": "Metronome",
+      "componentName": "MetronomeIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Practice & Accessories",
+      "keyline": "vertical",
+      "tags": [
+        "tempo",
+        "bpm",
+        "timing",
+        "practice",
+        "pendulum",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "studio-headphones",
+      "name": "Monitor Headphones",
+      "componentName": "StudioHeadphonesIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Studio & Stage",
+      "keyline": "circle",
+      "tags": [
+        "headphones",
+        "monitoring",
+        "mixing",
+        "audio",
+        "studio",
+        "listen"
+      ]
+    },
+    {
+      "id": "jazz-guitar",
+      "name": "Hollow-Body Guitar",
+      "componentName": "JazzGuitarIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "jazz",
+        "archtop",
+        "hollow-body",
+        "guitar",
+        "es-335",
+        "blues",
+        "f-holes"
+      ]
+    },
+    {
+      "id": "vibraphone",
+      "name": "Vibraphone",
+      "componentName": "VibraphoneIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "horizontal",
+      "tags": [
+        "vibes",
+        "vibraphone",
+        "jazz",
+        "mallets",
+        "resonators",
+        "pedal",
+        "percussion"
+      ]
+    },
+    {
+      "id": "electric-organ",
+      "name": "Electric Organ",
+      "componentName": "ElectricOrganIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Keys & Synths",
+      "keyline": "square",
+      "tags": [
+        "hammond",
+        "organ",
+        "b3",
+        "jazz",
+        "gospel",
+        "soul",
+        "drawbars",
+        "keys"
+      ]
+    },
+    {
+      "id": "upright-piano",
+      "name": "Upright Piano",
+      "componentName": "UprightPianoIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Keys & Synths",
+      "keyline": "square",
+      "tags": [
+        "piano",
+        "upright",
+        "stage",
+        "keys",
+        "band",
+        "studio",
+        "pedals"
+      ]
+    },
+    {
+      "id": "flugelhorn",
+      "name": "Flugelhorn",
+      "componentName": "FlugelhornIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Brass",
+      "keyline": "diagonal",
+      "tags": [
+        "flugelhorn",
+        "jazz",
+        "brass",
+        "horn",
+        "valves",
+        "mellow",
+        "conical"
+      ]
+    },
+    {
+      "id": "crash-cymbal",
+      "name": "Crash / Ride Cymbal",
+      "componentName": "CrashCymbalIcon",
+      "family": "band-studio",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "vertical",
+      "tags": [
+        "cymbal",
+        "ride",
+        "crash",
+        "jazz",
+        "drums",
+        "stand",
+        "percussion"
+      ]
+    },
+    {
+      "id": "cajon",
+      "name": "Cajon",
+      "componentName": "CajonIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "vertical",
+      "tags": [
+        "cajon",
+        "box-drum",
+        "acoustic",
+        "unplugged",
+        "percussion",
+        "flamenco",
+        "band"
+      ]
+    },
+    {
+      "id": "cowbell",
+      "name": "Cowbell",
+      "componentName": "CowbellIcon",
+      "family": "band-studio",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "cowbell",
+        "rock",
+        "funk",
+        "latin",
+        "percussion",
+        "rhythm",
+        "clamp"
+      ]
+    },
+    {
+      "id": "guitar-pick",
+      "name": "Guitar Pick",
+      "componentName": "GuitarPickIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Practice & Accessories",
+      "keyline": "square",
+      "tags": [
+        "pick",
+        "plectrum",
+        "guitar",
+        "bass",
+        "accessory",
+        "strum",
+        "rock"
+      ]
+    },
+    {
+      "id": "capo",
+      "name": "Capo",
+      "componentName": "CapoIcon",
+      "family": "gear-objects",
+      "tier": "Extended",
+      "subfamily": "Practice & Accessories",
+      "keyline": "square",
+      "tags": [
+        "capo",
+        "guitar",
+        "clamp",
+        "transpose",
+        "fret",
+        "acoustic",
+        "accessory"
+      ]
+    },
+    {
+      "id": "grand-piano",
+      "name": "Grand Piano",
+      "componentName": "GrandPianoIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Keyboards",
+      "keyline": "square",
+      "tags": [
+        "piano",
+        "grand",
+        "classical",
+        "concert",
+        "keys",
+        "recital"
+      ]
+    },
+    {
+      "id": "violin",
+      "name": "Violin",
+      "componentName": "ViolinIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "violin",
+        "fiddle",
+        "strings",
+        "orchestra",
+        "bow",
+        "chamber"
+      ]
+    },
+    {
+      "id": "cello",
+      "name": "Cello",
+      "componentName": "CelloIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Strings",
+      "keyline": "vertical",
+      "tags": [
+        "cello",
+        "violoncello",
+        "strings",
+        "orchestra",
+        "endpin",
+        "baroque"
+      ]
+    },
+    {
+      "id": "double-bass",
+      "name": "Double Bass",
+      "componentName": "DoubleBassIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "vertical",
+      "tags": [
+        "contrabass",
+        "upright",
+        "jazz",
+        "orchestra",
+        "strings",
+        "bass"
+      ]
+    },
+    {
+      "id": "concert-harp",
+      "name": "Concert Harp",
+      "componentName": "ConcertHarpIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Strings",
+      "keyline": "vertical",
+      "tags": [
+        "harp",
+        "pedal-harp",
+        "orchestra",
+        "plucked",
+        "strings",
+        "angelic"
+      ]
+    },
+    {
+      "id": "trumpet",
+      "name": "Trumpet",
+      "componentName": "TrumpetIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Brass",
+      "keyline": "diagonal",
+      "tags": [
+        "trumpet",
+        "brass",
+        "jazz",
+        "fanfare",
+        "valves",
+        "horn"
+      ]
+    },
+    {
+      "id": "french-horn",
+      "name": "French Horn",
+      "componentName": "FrenchHornIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Brass",
+      "keyline": "circle",
+      "tags": [
+        "horn",
+        "brass",
+        "symphony",
+        "coiled",
+        "orchestra",
+        "wind"
+      ]
+    },
+    {
+      "id": "trombone",
+      "name": "Trombone",
+      "componentName": "TromboneIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Brass",
+      "keyline": "diagonal",
+      "tags": [
+        "trombone",
+        "slide",
+        "brass",
+        "jazz",
+        "band",
+        "orchestra"
+      ]
+    },
+    {
+      "id": "tuba",
+      "name": "Tuba",
+      "componentName": "TubaIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Brass",
+      "keyline": "vertical",
+      "tags": [
+        "tuba",
+        "brass",
+        "low",
+        "symphony",
+        "marching",
+        "horn"
+      ]
+    },
+    {
+      "id": "concert-flute",
+      "name": "Concert Flute",
+      "componentName": "ConcertFluteIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Woodwinds",
+      "keyline": "diagonal",
+      "tags": [
+        "flute",
+        "woodwind",
+        "piccolo",
+        "orchestra",
+        "transverse",
+        "silver"
+      ]
+    },
+    {
+      "id": "clarinet",
+      "name": "Clarinet",
+      "componentName": "ClarinetIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Woodwinds",
+      "keyline": "diagonal",
+      "tags": [
+        "clarinet",
+        "woodwind",
+        "reed",
+        "jazz",
+        "orchestra",
+        "chamber"
+      ]
+    },
+    {
+      "id": "bass-clarinet",
+      "name": "Bass Clarinet",
+      "componentName": "BassClarinetIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Woodwinds",
+      "keyline": "vertical",
+      "tags": [
+        "bass-clarinet",
+        "clarinet",
+        "woodwind",
+        "reed",
+        "low",
+        "concert-band",
+        "orchestra",
+        "jazz"
+      ]
+    },
+    {
+      "id": "saxophone",
+      "name": "Alto Saxophone",
+      "componentName": "SaxophoneIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Woodwinds",
+      "keyline": "vertical",
+      "tags": [
+        "sax",
+        "saxophone",
+        "alto",
+        "alto-sax",
+        "jazz",
+        "reed",
+        "band",
+        "wind"
+      ]
+    },
+    {
+      "id": "tenor-sax",
+      "name": "Tenor Saxophone",
+      "componentName": "TenorSaxIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Woodwinds",
+      "keyline": "vertical",
+      "tags": [
+        "tenor",
+        "tenor-sax",
+        "sax",
+        "saxophone",
+        "jazz",
+        "big-band",
+        "reed",
+        "band",
+        "woodwind"
+      ]
+    },
+    {
+      "id": "bari-sax",
+      "name": "Baritone Saxophone",
+      "componentName": "BariSaxIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Woodwinds",
+      "keyline": "vertical",
+      "tags": [
+        "bari",
+        "baritone",
+        "bari-sax",
+        "sax",
+        "saxophone",
+        "jazz",
+        "big-band",
+        "funk",
+        "reed",
+        "woodwind"
+      ]
+    },
+    {
+      "id": "oboe",
+      "name": "Oboe",
+      "componentName": "OboeIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Woodwinds",
+      "keyline": "diagonal",
+      "tags": [
+        "oboe",
+        "double-reed",
+        "woodwind",
+        "symphony",
+        "tuning"
+      ]
+    },
+    {
+      "id": "bassoon",
+      "name": "Bassoon",
+      "componentName": "BassoonIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Woodwinds",
+      "keyline": "diagonal",
+      "tags": [
+        "bassoon",
+        "double-reed",
+        "woodwind",
+        "bocal",
+        "orchestra",
+        "low"
+      ]
+    },
+    {
+      "id": "timpani",
+      "name": "Timpani",
+      "componentName": "TimpaniIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "kettledrum",
+        "timpani",
+        "orchestra",
+        "mallets",
+        "percussion"
+      ]
+    },
+    {
+      "id": "music-stand",
+      "name": "Conductor Stand",
+      "componentName": "MusicStandIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Conducting & Scores",
+      "keyline": "vertical",
+      "tags": [
+        "stand",
+        "sheet-music",
+        "score",
+        "conductor",
+        "baton",
+        "orchestra"
+      ]
+    },
+    {
+      "id": "conductors-baton",
+      "name": "Conductor's Baton",
+      "componentName": "ConductorsBatonIcon",
+      "family": "gear-objects",
+      "tier": "Extended",
+      "subfamily": "Conducting & Scores",
+      "keyline": "diagonal",
+      "tags": [
+        "baton",
+        "conductor",
+        "maestro",
+        "orchestra",
+        "symphony",
+        "tempo",
+        "directing"
+      ]
+    },
+    {
+      "id": "tuning-fork",
+      "name": "Tuning Fork",
+      "componentName": "TuningForkIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Practice & Accessories",
+      "keyline": "vertical",
+      "tags": [
+        "tuning",
+        "fork",
+        "pitch",
+        "a440",
+        "acoustic",
+        "choir",
+        "orchestra",
+        "practice"
+      ]
+    },
+    {
+      "id": "sheet-music",
+      "name": "Sheet Music",
+      "componentName": "SheetMusicIcon",
+      "family": "gear-objects",
+      "tier": "Core",
+      "subfamily": "Conducting & Scores",
+      "keyline": "vertical",
+      "tags": [
+        "sheet-music",
+        "score",
+        "notation",
+        "notes",
+        "part",
+        "chart",
+        "paper",
+        "orchestra"
+      ]
+    },
+    {
+      "id": "viola",
+      "name": "Viola",
+      "componentName": "ViolaIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "vertical",
+      "tags": [
+        "viola",
+        "strings",
+        "alto",
+        "orchestra",
+        "quartet",
+        "bow",
+        "chamber"
+      ]
+    },
+    {
+      "id": "euphonium",
+      "name": "Euphonium",
+      "componentName": "EuphoniumIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Brass",
+      "keyline": "diagonal",
+      "tags": [
+        "euphonium",
+        "baritone",
+        "brass",
+        "concert-band",
+        "marching",
+        "horn",
+        "valves"
+      ]
+    },
+    {
+      "id": "tubular-bells",
+      "name": "Tubular Bells",
+      "componentName": "TubularBellsIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "chimes",
+        "tubular-bells",
+        "orchestra",
+        "concert-band",
+        "bells",
+        "percussion"
+      ]
+    },
+    {
+      "id": "marimba",
+      "name": "Marimba",
+      "componentName": "MarimbaIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "horizontal",
+      "tags": [
+        "marimba",
+        "mallets",
+        "orchestra",
+        "concert-band",
+        "resonators",
+        "percussion"
+      ]
+    },
+    {
+      "id": "crash-cymbals",
+      "name": "Orchestral Cymbals",
+      "componentName": "CrashCymbalsIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "cymbals",
+        "crash",
+        "piatti",
+        "orchestra",
+        "marching",
+        "concert-band",
+        "percussion"
+      ]
+    },
+    {
+      "id": "triangle",
+      "name": "Triangle",
+      "componentName": "TriangleIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "triangle",
+        "beater",
+        "orchestra",
+        "concert-band",
+        "percussion",
+        "metal"
+      ]
+    },
+    {
+      "id": "concert-bass-drum",
+      "name": "Concert Bass Drum",
+      "componentName": "ConcertBassDrumIcon",
+      "family": "classical",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "bass-drum",
+        "gran-cassa",
+        "orchestra",
+        "concert-band",
+        "mallet",
+        "percussion"
+      ]
+    },
+    {
+      "id": "gong",
+      "name": "Orchestral Gong",
+      "componentName": "GongIcon",
+      "family": "classical",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "gong",
+        "tam-tam",
+        "orchestra",
+        "symphony",
+        "bronze",
+        "percussion"
+      ]
+    },
+    {
+      "id": "ukulele",
+      "name": "Ukulele",
+      "componentName": "UkuleleIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "ukulele",
+        "hawaiian",
+        "folk",
+        "four-string",
+        "compact",
+        "acoustic"
+      ]
+    },
+    {
+      "id": "banjo",
+      "name": "Banjo",
+      "componentName": "BanjoIcon",
+      "family": "folk-world",
+      "tier": "Core",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "banjo",
+        "bluegrass",
+        "country",
+        "folk",
+        "americana",
+        "strings"
+      ]
+    },
+    {
+      "id": "mandolin",
+      "name": "Mandolin",
+      "componentName": "MandolinIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "mandolin",
+        "folk",
+        "italian",
+        "bluegrass",
+        "florentine",
+        "f-style",
+        "strings"
+      ]
+    },
+    {
+      "id": "accordion",
+      "name": "Accordion",
+      "componentName": "AccordionIcon",
+      "family": "folk-world",
+      "tier": "Core",
+      "subfamily": "Winds & Reeds",
+      "keyline": "horizontal",
+      "tags": [
+        "accordion",
+        "bellows",
+        "polka",
+        "folk",
+        "french",
+        "tango"
+      ]
+    },
+    {
+      "id": "harmonica",
+      "name": "Harmonica",
+      "componentName": "HarmonicaIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Winds & Reeds",
+      "keyline": "horizontal",
+      "tags": [
+        "harmonica",
+        "blues",
+        "harp",
+        "folk",
+        "reed",
+        "mouth-organ"
+      ]
+    },
+    {
+      "id": "bagpipes",
+      "name": "Bagpipes",
+      "componentName": "BagpipesIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Winds & Reeds",
+      "keyline": "square",
+      "tags": [
+        "bagpipes",
+        "celtic",
+        "scottish",
+        "drones",
+        "folk",
+        "wind"
+      ]
+    },
+    {
+      "id": "pan-flute",
+      "name": "Pan Flute",
+      "componentName": "PanFluteIcon",
+      "family": "folk-world",
+      "tier": "Core",
+      "subfamily": "Winds & Reeds",
+      "keyline": "square",
+      "tags": [
+        "panpipes",
+        "andean",
+        "syrinx",
+        "bamboo",
+        "folk",
+        "wind"
+      ]
+    },
+    {
+      "id": "djembe",
+      "name": "Djembe",
+      "componentName": "DjembeIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "vertical",
+      "tags": [
+        "djembe",
+        "african",
+        "hand-drum",
+        "goblet",
+        "world",
+        "percussion"
+      ]
+    },
+    {
+      "id": "conga-drum",
+      "name": "Conga Drum",
+      "componentName": "CongaDrumIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "vertical",
+      "tags": [
+        "conga",
+        "latin",
+        "afro-cuban",
+        "salsa",
+        "drum",
+        "percussion"
+      ]
+    },
+    {
+      "id": "bongos",
+      "name": "Bongos",
+      "componentName": "BongosIcon",
+      "family": "folk-world",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "horizontal",
+      "tags": [
+        "bongos",
+        "latin",
+        "cuban",
+        "hand-drum",
+        "percussion",
+        "duo"
+      ]
+    },
+    {
+      "id": "tambourine",
+      "name": "Tambourine",
+      "componentName": "TambourineIcon",
+      "family": "folk-world",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "circle",
+      "tags": [
+        "tambourine",
+        "jingles",
+        "shaker",
+        "folk",
+        "rhythm",
+        "percussion"
+      ]
+    },
+    {
+      "id": "maracas",
+      "name": "Maracas",
+      "componentName": "MaracasIcon",
+      "family": "folk-world",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "square",
+      "tags": [
+        "maracas",
+        "shaker",
+        "latin",
+        "caribbean",
+        "rhythm",
+        "percussion"
+      ]
+    },
+    {
+      "id": "sitar",
+      "name": "Sitar",
+      "componentName": "SitarIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "diagonal",
+      "tags": [
+        "sitar",
+        "indian",
+        "raga",
+        "plucked",
+        "hindustani",
+        "world"
+      ]
+    },
+    {
+      "id": "erhu",
+      "name": "Erhu",
+      "componentName": "ErhuIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Strings",
+      "keyline": "vertical",
+      "tags": [
+        "erhu",
+        "chinese",
+        "fiddle",
+        "bowed",
+        "two-string",
+        "world"
+      ]
+    },
+    {
+      "id": "kalimba",
+      "name": "Kalimba",
+      "componentName": "KalimbaIcon",
+      "family": "folk-world",
+      "tier": "Extended",
+      "subfamily": "Percussion",
+      "keyline": "vertical",
+      "tags": [
+        "kalimba",
+        "mbira",
+        "thumb-piano",
+        "african",
+        "acoustic",
+        "world"
+      ]
+    },
+    {
+      "id": "xylophone",
+      "name": "Xylophone",
+      "componentName": "XylophoneIcon",
+      "family": "folk-world",
+      "tier": "Core",
+      "subfamily": "Percussion",
+      "keyline": "horizontal",
+      "tags": [
+        "xylophone",
+        "marimba",
+        "balafon",
+        "bars",
+        "mallets",
+        "percussion"
+      ]
+    },
+    {
+      "id": "treble-clef",
+      "name": "Treble Clef",
+      "componentName": "TrebleClefIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Clefs",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "g clef",
+        "staff",
+        "pitch"
+      ]
+    },
+    {
+      "id": "bass-clef",
+      "name": "Bass Clef",
+      "componentName": "BassClefIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Clefs",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "f clef",
+        "staff",
+        "pitch"
+      ]
+    },
+    {
+      "id": "alto-clef",
+      "name": "Alto Clef",
+      "componentName": "AltoClefIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Clefs",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "c clef",
+        "viola",
+        "staff",
+        "pitch"
+      ]
+    },
+    {
+      "id": "quarter-note",
+      "name": "Quarter Note",
+      "componentName": "QuarterNoteIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "crotchet",
+        "beat",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "eighth-note",
+      "name": "Eighth Note",
+      "componentName": "EighthNoteIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "quaver",
+        "flag",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "beamed-eighth-notes",
+      "name": "Beamed Eighth Notes",
+      "componentName": "BeamedEighthNotesIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "quavers",
+        "beam",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "whole-rest",
+      "name": "Whole Rest",
+      "componentName": "WholeRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "semibreve rest",
+        "measure rest",
+        "silence"
+      ]
+    },
+    {
+      "id": "half-rest",
+      "name": "Half Rest",
+      "componentName": "HalfRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "minim rest",
+        "silence",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "quarter-rest",
+      "name": "Quarter Rest",
+      "componentName": "QuarterRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "crotchet rest",
+        "silence",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "eighth-rest",
+      "name": "Eighth Rest",
+      "componentName": "EighthRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "quaver rest",
+        "silence",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "sixteenth-rest",
+      "name": "Sixteenth Rest",
+      "componentName": "SixteenthRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "semiquaver rest",
+        "silence",
+        "rhythm"
+      ]
+    },
+    {
+      "id": "thirty-second-rest",
+      "name": "Thirty Second Rest",
+      "componentName": "ThirtySecondRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "demisemiquaver rest",
+        "32nd rest",
+        "silence"
+      ]
+    },
+    {
+      "id": "sharp",
+      "name": "Sharp",
+      "componentName": "SharpIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Accidentals",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "semitone",
+        "pitch",
+        "accidental"
+      ]
+    },
+    {
+      "id": "flat",
+      "name": "Flat",
+      "componentName": "FlatIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Accidentals",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "semitone",
+        "pitch",
+        "accidental"
+      ]
+    },
+    {
+      "id": "natural",
+      "name": "Natural",
+      "componentName": "NaturalIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Accidentals",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "cancel",
+        "pitch",
+        "accidental"
+      ]
+    },
+    {
+      "id": "fermata",
+      "name": "Fermata",
+      "componentName": "FermataIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "hold",
+        "pause",
+        "duration"
+      ]
+    },
+    {
+      "id": "end-repeat",
+      "name": "End Repeat",
+      "componentName": "EndRepeatIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "repeat sign",
+        "barline",
+        "repeat bar"
+      ]
+    },
+    {
+      "id": "common-time",
+      "name": "Common Time",
+      "componentName": "CommonTimeIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "4/4",
+        "meter"
+      ]
+    },
+    {
+      "id": "cut-time",
+      "name": "Cut Time",
+      "componentName": "CutTimeIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "2/2",
+        "alla breve",
+        "meter"
+      ]
+    },
+    {
+      "id": "time-signature-2-2",
+      "name": "2/2 Time",
+      "componentName": "TimeSignature2Over2Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "2/2",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-3-2",
+      "name": "3/2 Time",
+      "componentName": "TimeSignature3Over2Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "3/2",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-2-4",
+      "name": "2/4 Time",
+      "componentName": "TimeSignature2Over4Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "2/4",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-3-4",
+      "name": "3/4 Time",
+      "componentName": "TimeSignature3Over4Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "3/4",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-4-4",
+      "name": "4/4 Time",
+      "componentName": "TimeSignature4Over4Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "4/4",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-5-4",
+      "name": "5/4 Time",
+      "componentName": "TimeSignature5Over4Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "5/4",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-3-8",
+      "name": "3/8 Time",
+      "componentName": "TimeSignature3Over8Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "3/8",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-5-8",
+      "name": "5/8 Time",
+      "componentName": "TimeSignature5Over8Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "5/8",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-6-8",
+      "name": "6/8 Time",
+      "componentName": "TimeSignature6Over8Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "6/8",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-7-8",
+      "name": "7/8 Time",
+      "componentName": "TimeSignature7Over8Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "7/8",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-9-8",
+      "name": "9/8 Time",
+      "componentName": "TimeSignature9Over8Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "9/8",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "time-signature-12-8",
+      "name": "12/8 Time",
+      "componentName": "TimeSignature12Over8Icon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Time Signatures",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "12/8",
+        "meter",
+        "time signature"
+      ]
+    },
+    {
+      "id": "whole-note",
+      "name": "Whole Note",
+      "componentName": "WholeNoteIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Notes & Rests",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "semibreve",
+        "duration"
+      ]
+    },
+    {
+      "id": "half-note",
+      "name": "Half Note",
+      "componentName": "HalfNoteIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "minim",
+        "duration"
+      ]
+    },
+    {
+      "id": "sixteenth-note",
+      "name": "Sixteenth Note",
+      "componentName": "SixteenthNoteIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "semiquaver",
+        "16th note",
+        "duration"
+      ]
+    },
+    {
+      "id": "thirty-second-note",
+      "name": "Thirty Second Note",
+      "componentName": "ThirtySecondNoteIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "demisemiquaver",
+        "32nd note",
+        "duration"
+      ]
+    },
+    {
+      "id": "dotted-quarter-note",
+      "name": "Dotted Quarter Note",
+      "componentName": "DottedQuarterNoteIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "dotted crotchet",
+        "augmentation dot",
+        "duration"
+      ]
+    },
+    {
+      "id": "multimeasure-rest",
+      "name": "Multimeasure Rest",
+      "componentName": "MultimeasureRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "multiple measure rest",
+        "h-bar",
+        "silence"
+      ]
+    },
+    {
+      "id": "double-sharp",
+      "name": "Double Sharp",
+      "componentName": "DoubleSharpIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Accidentals",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "accidental",
+        "whole step",
+        "pitch"
+      ]
+    },
+    {
+      "id": "double-flat",
+      "name": "Double Flat",
+      "componentName": "DoubleFlatIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Accidentals",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "accidental",
+        "whole step",
+        "pitch"
+      ]
+    },
+    {
+      "id": "music-staff",
+      "name": "Music Staff",
+      "componentName": "MusicStaffIcon",
+      "family": "music-notation",
+      "tier": "Core",
+      "subfamily": "Score Markings",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "stave",
+        "staff lines",
+        "pitch"
+      ]
+    },
+    {
+      "id": "double-barline",
+      "name": "Double Barline",
+      "componentName": "DoubleBarlineIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "section",
+        "measure divider"
+      ]
+    },
+    {
+      "id": "final-barline",
+      "name": "Final Barline",
+      "componentName": "FinalBarlineIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "end bar",
+        "closing barline"
+      ]
+    },
+    {
+      "id": "start-repeat",
+      "name": "Start Repeat",
+      "componentName": "StartRepeatIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "repeat sign",
+        "begin repeat",
+        "barline"
+      ]
+    },
+    {
+      "id": "coda",
+      "name": "Coda",
+      "componentName": "CodaIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "circle",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "to coda",
+        "navigation",
+        "ending"
+      ]
+    },
+    {
+      "id": "segno",
+      "name": "Segno",
+      "componentName": "SegnoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "dal segno",
+        "D.S.",
+        "navigation"
+      ]
+    },
+    {
+      "id": "staccato",
+      "name": "Staccato",
+      "componentName": "StaccatoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "short",
+        "detached",
+        "articulation"
+      ]
+    },
+    {
+      "id": "tenuto",
+      "name": "Tenuto",
+      "componentName": "TenutoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "hold",
+        "sustain",
+        "articulation"
+      ]
+    },
+    {
+      "id": "musical-accent",
+      "name": "Accent",
+      "componentName": "AccentIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "emphasis",
+        "attack",
+        "articulation"
+      ]
+    },
+    {
+      "id": "marcato",
+      "name": "Marcato",
+      "componentName": "MarcatoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "accent",
+        "marked",
+        "articulation"
+      ]
+    },
+    {
+      "id": "breath-mark",
+      "name": "Breath Mark",
+      "componentName": "BreathMarkIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "breath",
+        "phrasing",
+        "comma"
+      ]
+    },
+    {
+      "id": "caesura",
+      "name": "Caesura",
+      "componentName": "CaesuraIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "railroad tracks",
+        "pause",
+        "break"
+      ]
+    },
+    {
+      "id": "crescendo",
+      "name": "Crescendo",
+      "componentName": "CrescendoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "hairpin",
+        "louder",
+        "dynamics"
+      ]
+    },
+    {
+      "id": "diminuendo",
+      "name": "Diminuendo",
+      "componentName": "DiminuendoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "decrescendo",
+        "hairpin",
+        "softer"
+      ]
+    },
+    {
+      "id": "trill",
+      "name": "Trill",
+      "componentName": "TrillIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Ornaments",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "ornament",
+        "embellishment",
+        "tr"
+      ]
+    },
+    {
+      "id": "up-bow",
+      "name": "Up Bow",
+      "componentName": "UpBowIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "bowing",
+        "strings",
+        "upstroke"
+      ]
+    },
+    {
+      "id": "down-bow",
+      "name": "Down Bow",
+      "componentName": "DownBowIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "bowing",
+        "strings",
+        "downstroke"
+      ]
+    },
+    {
+      "id": "neutral-clef",
+      "name": "Neutral Clef",
+      "componentName": "NeutralClefIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Clefs",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "percussion clef",
+        "unpitched"
+      ]
+    },
+    {
+      "id": "breve-note",
+      "name": "Breve Note",
+      "componentName": "BreveNoteIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "double whole note",
+        "duration"
+      ]
+    },
+    {
+      "id": "sixty-fourth-note",
+      "name": "Sixty Fourth Note",
+      "componentName": "SixtyFourthNoteIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "64th note",
+        "hemidemisemiquaver"
+      ]
+    },
+    {
+      "id": "breve-rest",
+      "name": "Breve Rest",
+      "componentName": "BreveRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "double whole rest",
+        "silence"
+      ]
+    },
+    {
+      "id": "sixty-fourth-rest",
+      "name": "Sixty Fourth Rest",
+      "componentName": "SixtyFourthRestIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "64th rest",
+        "hemidemisemiquaver rest"
+      ]
+    },
+    {
+      "id": "single-barline",
+      "name": "Single Barline",
+      "componentName": "SingleBarlineIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "measure divider",
+        "bar line"
+      ]
+    },
+    {
+      "id": "measure-repeat",
+      "name": "Measure Repeat",
+      "componentName": "MeasureRepeatIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "one-bar repeat",
+        "repeat measure",
+        "simile"
+      ]
+    },
+    {
+      "id": "first-ending",
+      "name": "First Ending",
+      "componentName": "FirstEndingIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "volta",
+        "prima volta",
+        "1st ending"
+      ]
+    },
+    {
+      "id": "second-ending",
+      "name": "Second Ending",
+      "componentName": "SecondEndingIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "volta",
+        "seconda volta",
+        "2nd ending"
+      ]
+    },
+    {
+      "id": "staccatissimo",
+      "name": "Staccatissimo",
+      "componentName": "StaccatissimoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "short",
+        "detached",
+        "wedge"
+      ]
+    },
+    {
+      "id": "tenuto-staccato",
+      "name": "Tenuto Staccato",
+      "componentName": "TenutoStaccatoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "portato",
+        "mezzo staccato",
+        "loure"
+      ]
+    },
+    {
+      "id": "slur",
+      "name": "Slur",
+      "componentName": "SlurIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Articulations",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "legato",
+        "phrasing",
+        "phrase mark"
+      ]
+    },
+    {
+      "id": "tie",
+      "name": "Tie",
+      "componentName": "TieIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "duration",
+        "hold",
+        "tied note"
+      ]
+    },
+    {
+      "id": "triplet",
+      "name": "Triplet",
+      "componentName": "TripletIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Notes & Rests",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "tuplet",
+        "rhythm",
+        "three"
+      ]
+    },
+    {
+      "id": "upper-mordent",
+      "name": "Upper Mordent",
+      "componentName": "UpperMordentIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Ornaments",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "mordent",
+        "ornament"
+      ]
+    },
+    {
+      "id": "lower-mordent",
+      "name": "Lower Mordent",
+      "componentName": "LowerMordentIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Ornaments",
+      "keyline": "square",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "inverted mordent",
+        "ornament"
+      ]
+    },
+    {
+      "id": "ornament-turn",
+      "name": "Turn",
+      "componentName": "TurnIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Ornaments",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "gruppetto",
+        "ornament"
+      ]
+    },
+    {
+      "id": "arpeggio",
+      "name": "Arpeggio",
+      "componentName": "ArpeggioIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "rolled chord",
+        "broken chord",
+        "arpeggiate"
+      ]
+    },
+    {
+      "id": "tremolo",
+      "name": "Tremolo",
+      "componentName": "TremoloIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "tremolando",
+        "slashes",
+        "rapid repetition"
+      ]
+    },
+    {
+      "id": "harmonic-circle",
+      "name": "Harmonic Circle",
+      "componentName": "HarmonicCircleIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "natural harmonic",
+        "flageolet",
+        "strings"
+      ]
+    },
+    {
+      "id": "pedal-release",
+      "name": "Pedal Release",
+      "componentName": "PedalReleaseIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "circle",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "damper pedal",
+        "asterisk",
+        "piano"
+      ]
+    },
+    {
+      "id": "sustain-pedal",
+      "name": "Sustain Pedal Bracket",
+      "componentName": "SustainPedalBracketIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "pedal line",
+        "damper pedal",
+        "piano"
+      ]
+    },
+    {
+      "id": "glissando",
+      "name": "Glissando",
+      "componentName": "GlissandoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Playing Techniques",
+      "keyline": "diagonal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "slide",
+        "gliss",
+        "portamento"
+      ]
+    },
+    {
+      "id": "ledger-line",
+      "name": "Ledger Line",
+      "componentName": "LedgerLineIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "leger line",
+        "extra staff line",
+        "pitch"
+      ]
+    },
+    {
+      "id": "ottava-up",
+      "name": "Ottava Up",
+      "componentName": "OttavaUpIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "8va",
+        "octave higher",
+        "ottava alta"
+      ]
+    },
+    {
+      "id": "ottava-down",
+      "name": "Ottava Down",
+      "componentName": "OttavaDownIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Score Markings",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "8vb",
+        "ottava bassa",
+        "octave lower"
+      ]
+    },
+    {
+      "id": "dynamic-p",
+      "name": "Piano Dynamic",
+      "componentName": "PianoDynamicIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "p",
+        "dynamic marking",
+        "piano",
+        "soft"
+      ]
+    },
+    {
+      "id": "dynamic-pp",
+      "name": "Pianissimo",
+      "componentName": "PianissimoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "pp",
+        "dynamic marking",
+        "very soft"
+      ]
+    },
+    {
+      "id": "dynamic-ppp",
+      "name": "Pianississimo",
+      "componentName": "PianississimoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "ppp",
+        "dynamic marking",
+        "extremely soft",
+        "piano pianissimo"
+      ]
+    },
+    {
+      "id": "dynamic-mp",
+      "name": "Mezzo Piano",
+      "componentName": "MezzoPianoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "mp",
+        "dynamic marking",
+        "moderately soft"
+      ]
+    },
+    {
+      "id": "dynamic-mf",
+      "name": "Mezzo Forte",
+      "componentName": "MezzoForteIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "mf",
+        "dynamic marking",
+        "moderately loud"
+      ]
+    },
+    {
+      "id": "dynamic-f",
+      "name": "Forte",
+      "componentName": "ForteIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "vertical",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "f",
+        "dynamic marking",
+        "loud"
+      ]
+    },
+    {
+      "id": "dynamic-ff",
+      "name": "Fortissimo",
+      "componentName": "FortissimoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "ff",
+        "dynamic marking",
+        "very loud"
+      ]
+    },
+    {
+      "id": "dynamic-fff",
+      "name": "Fortississimo",
+      "componentName": "FortississimoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "fff",
+        "dynamic marking",
+        "extremely loud",
+        "forte fortissimo"
+      ]
+    },
+    {
+      "id": "dynamic-sfz",
+      "name": "Sforzando",
+      "componentName": "SforzandoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "sfz",
+        "dynamic marking",
+        "sudden accent"
+      ]
+    },
+    {
+      "id": "dynamic-fp",
+      "name": "Forte Piano",
+      "componentName": "FortePianoIcon",
+      "family": "music-notation",
+      "tier": "Extended",
+      "subfamily": "Dynamics",
+      "keyline": "horizontal",
+      "tags": [
+        "music",
+        "notation",
+        "symbol",
+        "fp",
+        "dynamic marking",
+        "forte followed by piano"
+      ]
+    }
+  ]
+}

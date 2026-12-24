@@ -1,0 +1,95 @@
+{
+  "name": "bandbliss-icons",
+  "version": "1.0.0",
+  "description": "Modern 24×24 Pure Monotone Solid musical instrument, gear & notation icons (164 tree-shakeable icons across band, classical, folk & world, gear & objects, and music notation).",
+  "license": "MIT",
+  "author": "BandBliss",
+  "homepage": "https://icons.bandbliss.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Victris-AI/bandbliss-icons.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "main": "./dist/react/index.cjs",
+  "module": "./dist/react/index.js",
+  "types": "./dist/react/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/react/index.d.ts",
+      "import": "./dist/react/index.js",
+      "require": "./dist/react/index.cjs"
+    },
+    "./react": {
+      "types": "./dist/react/index.d.ts",
+      "import": "./dist/react/index.js",
+      "require": "./dist/react/index.cjs"
+    },
+    "./react/icons/*": {
+      "types": "./dist/react/icons/*.d.ts",
+      "import": "./dist/react/icons/*.js"
+    },
+    "./vue": {
+      "types": "./dist/vue/index.d.ts",
+      "import": "./dist/vue/index.js"
+    },
+    "./vue/icons/*": {
+      "import": "./dist/vue/icons/*.js"
+    },
+    "./svelte": {
+      "types": "./dist/svelte/index.d.ts",
+      "svelte": "./dist/svelte/index.js"
+    },
+    "./svelte/icons/*": {
+      "svelte": "./dist/svelte/icons/*.svelte"
+    },
+    "./icons/*": "./icons/*.svg",
+    "./sprite.svg": "./icons/sprite.svg",
+    "./icons.json": "./icons.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "icons",
+    "icons.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "icons",
+    "svg",
+    "monotone-solid",
+    "solid-icons",
+    "music",
+    "instruments",
+    "musical-instruments",
+    "music-notation",
+    "react-icons",
+    "vue-icons",
+    "svelte-icons",
+    "tree-shakeable",
+    "esm"
+  ],
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "vue": ">=3.5.0",
+    "svelte": ">=4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    },
+    "svelte": {
+      "optional": true
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

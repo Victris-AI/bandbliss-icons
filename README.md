@@ -43,7 +43,7 @@ import { ElectricGuitarIcon as SvelteIcon } from "bandbliss-icons/svelte";
 
 ```html
 <svg width="24" height="24" aria-hidden="true" focusable="false">
-  <use href="https://cdn.jsdelivr.net/npm/bandbliss-icons@1.0.1/icons/sprite.svg#bb-electric-guitar" />
+  <use href="https://cdn.jsdelivr.net/npm/bandbliss-icons@1.0.0/icons/sprite.svg#bb-electric-guitar" />
 </svg>
 ```
 

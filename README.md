@@ -4,6 +4,8 @@ Modern 24×24 Pure Monotone Solid musical instrument, gear & notation icon libra
 
 **[Browse all the BandBliss icons at icons.bandbliss.com](https://icons.bandbliss.com)**
 
+[Made by BandBliss, software for running bands, orchestras and choirs](https://bandbliss.com)
+
 ## Install
 
 ```bash
@@ -43,7 +45,7 @@ import { ElectricGuitarIcon as SvelteIcon } from "bandbliss-icons/svelte";
 
 ```html
 <svg width="24" height="24" aria-hidden="true" focusable="false">
-  <use href="https://cdn.jsdelivr.net/npm/bandbliss-icons@1.0.1/icons/sprite.svg#bb-electric-guitar" />
+  <use href="https://cdn.jsdelivr.net/npm/bandbliss-icons@1.0.2/icons/sprite.svg#bb-electric-guitar" />
 </svg>
 ```
 
